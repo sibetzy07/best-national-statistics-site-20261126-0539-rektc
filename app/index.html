@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="StatNusa — Indonesia in numbers. Population, economy, labour, prices, health and education statistics for Indonesia, 2020–2025, with charts and downloadable tables. Works fully offline.">
+<title>StatNusa — Indonesia in Numbers</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="#/overview" aria-label="StatNusa home">
+      <span class="brand-mark" aria-hidden="true">SN</span>
+      <span class="brand-text"><strong>StatNusa</strong><small>Indonesia in numbers</small></span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav" type="button">Menu</button>
+    <nav class="mainnav" id="mainNav" aria-label="Sections">
+      <a href="#/overview" data-route="overview">Overview</a>
+      <a href="#/population" data-route="population">Population</a>
+      <a href="#/economy" data-route="economy">Economy</a>
+      <a href="#/labour" data-route="labour">Labour</a>
+      <a href="#/prices" data-route="prices">Prices</a>
+      <a href="#/health" data-route="health">Health</a>
+      <a href="#/education" data-route="education">Education</a>
+      <a href="#/regions" data-route="regions">Regions</a>
+      <a href="#/about" data-route="about">About &amp; sources</a>
+    </nav>
+  </div>
+</header>
+
+<div class="ticker" role="note">
+  <div class="wrap ticker-inner">
+    <span class="ticker-label">Latest</span>
+    <span id="tickerText">Population 284.4 million (2025) · GDP growth 5.11% (2025) · Unemployment 4.76% (Feb 2025) · Inflation 1.57% (Dec 2024) · Poverty 8.57% (Sep 2024)</span>
+  </div>
+</div>
+
+<main id="app" class="wrap" aria-live="polite"></main>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <div>
+      <strong>StatNusa</strong> — an independent, original statistics site about Indonesia.
+      Figures are compiled from published official statistics; see <a href="#/about">About &amp; sources</a> for publishers and methods.
+      This site is not affiliated with any government statistics office.
+    </div>
+    <div class="footer-meta">Data coverage 2020–2025 · Updated 26 November 2026 · Works fully offline · No tracking</div>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
